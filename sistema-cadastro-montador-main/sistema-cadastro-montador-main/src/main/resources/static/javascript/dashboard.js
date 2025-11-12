@@ -71,7 +71,7 @@ async function carregarOrdensNaTabela() {
         }
 
         ordens.forEach(os => {
-            // Mapeamento usando as propriedades exatas do seu JSON (apenas IDs e status)
+            // Mapeamento usando as propriedades exatas do JSON (apenas IDs e status)
             const numeroOs = os.numeroOs || os.id; 
             const cliente = `ID: ${os.clienteId || 'N/A'}`; // Mostra ID
             const endereco = os.enderecoServico || 'N/A';
